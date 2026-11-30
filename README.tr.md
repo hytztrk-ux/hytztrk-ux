@@ -27,7 +27,11 @@
 <p align="center">
   <a href="https://github.com/hytztrk-ux/promptcheck/blob/main/README.tr.md"><img src="assets/card-promptcheck.svg" alt="promptcheck: prompt'lar için test aracı." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/askdir/blob/main/README.tr.md"><img src="assets/card-askdir.svg" alt="askdir: bir klasördeki belgelere yerelde soru sorun." width="32%"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/hytztrk-ux/moot/blob/main/README.tr.md"><img src="assets/card-moot.svg" alt="moot: yapay zekâ modelleri bir soruyu takımlar hâlinde tartışır, raporu başkan yazar." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/AI-PULSE"><img src="assets/card-aipulse.svg" alt="AI Pulse: yapay zekâ limitleriniz, kotalarınız ve bakiyeleriniz tek bir masaüstü aracında." width="32%"></a>
 </p>
 
 **[NEXNEXUS](https://nexnexus.com)**'ta mühendisliği yönetiyorum; kendi ERP platformumuz dahil kurumsal yazılım ve
@@ -59,12 +63,12 @@ Ayrıntılar hazır olana kadar bizde kalıyor. Göstermek için en çok sabırs
 | **[promptcheck](https://github.com/hytztrk-ux/promptcheck/blob/main/README.tr.md)** | Prompt'lar için test aracı: beklentiler tek bir TOML dosyasında, birden çok modele karşı çalışır | Dün çalışan bir prompt, model değişince CI'da açıkça kırılmalı |
 | **[askdir](https://github.com/hytztrk-ux/askdir/blob/main/README.tr.md)** | Bir klasörü tek bir SQLite dosyasına indeksler, yerel modelle kaynak göstererek soruları cevaplar | Kendi belgelerinize soru sormak için onları bir yere yüklemeniz gerekmemeli |
 | **[moot](https://github.com/hytztrk-ux/moot/blob/main/README.tr.md)** | Birden çok yapay zekâ modelini takımlar hâlinde, turlarla tartıştırır; sonuç raporunu başkan model yazar | Zor bir soruda tek bir modelin ilk cevabı yerine, birbirini sınayan birkaç görüşün vardığı sonucu görmek için |
+| **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)** | ChatGPT, Claude, Gemini ve diğerlerindeki abonelik limitlerini, kotaları ve API bakiyelerini tek bir Windows masaüstü aracında gösterir | Limitin dolmasına ne kadar kaldığını görmek için on ayrı sekme açmak gerekmemeli |
 
-Hepsi Rust ile yazıldı, MIT lisanslı, İngilizce ve Türkçe belgeli; Linux, macOS ve Windows için hazır
-derlenmiş sürümleri var.
+AI Pulse dışındakilerin hepsi Rust ile yazıldı, İngilizce ve Türkçe belgeli; Linux, macOS ve Windows için
+hazır derlenmiş sürümleri var. AI Pulse, Tauri ile yazılmış bir Windows uygulaması. Hepsi MIT lisanslı.
 
-Ayrıca: **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)**, yapay zekâ aboneliklerini, kotaları ve API
-bakiyelerini izleyen bir Windows masaüstü uygulaması, ve **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, görsel, sohbet ve ses
+Ayrıca: **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, görsel, sohbet ve ses
 modellerini yerelde çalıştıran taşınabilir bir stüdyo.
 
 ### Günlük iş

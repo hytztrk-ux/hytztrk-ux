@@ -27,7 +27,11 @@
 <p align="center">
   <a href="https://github.com/hytztrk-ux/promptcheck"><img src="assets/card-promptcheck.svg" alt="promptcheck: a test runner for prompts." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/askdir"><img src="assets/card-askdir.svg" alt="askdir: ask questions about a folder of documents, locally." width="32%"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/hytztrk-ux/moot"><img src="assets/card-moot.svg" alt="moot: AI models argue a question in teams; a chair model writes the report." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/AI-PULSE"><img src="assets/card-aipulse.svg" alt="AI Pulse: your AI limits, quotas and balances in one desktop widget." width="32%"></a>
 </p>
 
 I run engineering at **[NEXNEXUS](https://nexnexus.com)**, where we build enterprise software,
@@ -59,12 +63,12 @@ The details stay under wraps until it is ready. It is the thing I am most impati
 | **[promptcheck](https://github.com/hytztrk-ux/promptcheck)** | A test runner for prompts: expectations in one TOML file, run against several models | A prompt that worked yesterday should fail loudly in CI when the model changes |
 | **[askdir](https://github.com/hytztrk-ux/askdir)** | Indexes a folder into one SQLite file and answers questions about it with a local model, with citations | Asking your own documents a question should not mean uploading them |
 | **[moot](https://github.com/hytztrk-ux/moot)** | Several AI models argue a question in teams and rounds, and a chair model writes the report | On a hard question, one model's first answer is worth less than what several come to after testing each other |
+| **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)** | Shows subscription limits, rolling quotas and API balances for ChatGPT, Claude, Gemini and others in one Windows desktop widget | Seeing how much of a limit is left should not take ten browser tabs |
 
-All of them are written in Rust, MIT licensed, documented in English and Turkish, and ship prebuilt binaries
-for Linux, macOS and Windows.
+Everything except AI Pulse is written in Rust, documented in English and Turkish, and ships prebuilt
+binaries for Linux, macOS and Windows. AI Pulse is a Windows app built with Tauri. All of it is MIT licensed.
 
-Also here: **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)**, a Windows desktop monitor for AI
-subscriptions, quotas and API balances, and **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, a portable studio
+Also here: **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, a portable studio
 for running image, chat and speech models locally.
 
 ### Day to day
