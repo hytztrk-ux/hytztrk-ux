@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210" role="img" aria-label="moot: AI models argue a question in teams. A chair model writes the report.">
+  <rect x="1" y="1" width="398" height="208" rx="16" fill="#11161d" stroke="#2f3a47" stroke-width="2"/>
+  <g transform="translate(28 26)"><circle cx="28" cy="28" r="28" fill="#d4a72c"/><path d="M19.3 17.5c-7 6.1-7 18.4 0 24.5M36.8 17.5c7 6.1 7 18.4 0 24.5" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/><circle cx="28" cy="29.8" r="4.6" fill="#fff"/></g>
+  <text x="28" y="118" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#f1f4f8" letter-spacing="-0.6">moot</text>
+  <text x="28" y="146" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#a3adba">AI models argue a question in teams.</text>
+  <text x="28" y="167" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#a3adba">A chair model writes the report.</text>
+  <text x="28" y="192" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#a3adba" opacity="0.75" letter-spacing="1.4">RUST · LOCAL WEB UI · MIT</text>
+</svg>
