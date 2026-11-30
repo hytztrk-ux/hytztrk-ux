@@ -18,6 +18,16 @@
   <a href="https://github.com/hytztrk-ux/neatly/blob/main/README.tr.md"><img src="assets/card-neatly.svg" alt="neatly: kural tabanlı dosya düzenleyici." width="32%"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/hytztrk-ux/redactly/blob/main/README.tr.md"><img src="assets/card-redactly.svg" alt="redactly: yapay zekâ isteklerindeki kişisel veriyi yerelde maskeler." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/fitcheck/blob/main/README.tr.md"><img src="assets/card-fitcheck.svg" alt="fitcheck: bu makinede hangi yerel model çalışır." width="32%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hytztrk-ux/promptcheck/blob/main/README.tr.md"><img src="assets/card-promptcheck.svg" alt="promptcheck: prompt'lar için test aracı." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/askdir/blob/main/README.tr.md"><img src="assets/card-askdir.svg" alt="askdir: bir klasördeki belgelere yerelde soru sorun." width="32%"></a>
+</p>
+
 **[NEXNEXUS](https://nexnexus.com)**'ta mühendisliği yönetiyorum; kendi ERP platformumuz dahil kurumsal yazılım ve
 bunları birbirine bağlayan entegrasyonlar geliştiriyoruz. **[BlackFlagBytes](https://www.blackflagbytes.com)**'ta
 oyun tasarlıyorum. Arada, var olmasını istediğim küçük araçları yazıp burada yayınlıyorum.
@@ -41,11 +51,16 @@ Ayrıntılar hazır olana kadar bizde kalıyor. Göstermek için en çok sabırs
 | **[leafcut](https://github.com/hytztrk-ux/leafcut/blob/main/README.tr.md)** | PDF'leri masaüstü uygulamasından ya da terminalden birleştirir, böler, döndürür, sıkıştırır | Bir PDF'i düzenlemek için sözleşmenizi bir web sitesine yüklemek zorunda kalmamalısınız |
 | **[watchpost](https://github.com/hytztrk-ux/watchpost/blob/main/README.tr.md)** | Siteleri, portları ve TLS sertifikalarını izler; uyarı gönderir, durum sayfası sunar | Küçük bir sunucuyu izlemek, sunucunun ayırabileceğinden fazla bellek harcamamalı |
 | **[neatly](https://github.com/hytztrk-ux/neatly/blob/main/README.tr.md)** | Birkaç TOML kuralıyla çalışan dosya düzenleyici | İndirilenler klasörünü toplamak, ancak önce önizleyip sonra geri alabiliyorsanız güvenlidir |
+| **[redactly](https://github.com/hytztrk-ux/redactly/blob/main/README.tr.md)** | Yapay zekâ API isteklerindeki kişisel veriyi maskeleyen, cevapta geri yerine koyan yerel bir vekil sunucu | Bir müşterinin T.C. kimlik numarası ya da IBAN'ı, biri prompt'a yapıştırdı diye şirketten çıkmamalı |
+| **[fitcheck](https://github.com/hytztrk-ux/fitcheck/blob/main/README.tr.md)** | RAM, işlemci ve ekran kartınıza bakıp hangi yerel modellerin çalışacağını söyler, hızını ölçer | "Bu model bende çalışır mı?" sorusunun cevabı 20 GB indirmeden önce bilinmeli |
+| **[promptcheck](https://github.com/hytztrk-ux/promptcheck/blob/main/README.tr.md)** | Prompt'lar için test aracı: beklentiler tek bir TOML dosyasında, birden çok modele karşı çalışır | Dün çalışan bir prompt, model değişince CI'da açıkça kırılmalı |
+| **[askdir](https://github.com/hytztrk-ux/askdir/blob/main/README.tr.md)** | Bir klasörü tek bir SQLite dosyasına indeksler, yerel modelle kaynak göstererek soruları cevaplar | Kendi belgelerinize soru sormak için onları bir yere yüklemeniz gerekmemeli |
 
-Üçü de Rust ile yazıldı, MIT lisanslı, İngilizce ve Türkçe belgeli; Linux, macOS ve Windows için hazır
-derlenmiş sürümleri var.
+Hepsi Rust ile yazıldı, MIT lisanslı, İngilizce ve Türkçe belgeli. leafcut, watchpost ve neatly için Linux,
+macOS ve Windows'ta hazır derlenmiş sürümler var; yeni dört araç şimdilik kaynaktan derleniyor.
 
-Ayrıca: **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, görsel, sohbet ve ses
+Ayrıca: **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)**, yapay zekâ aboneliklerini, kotaları ve API
+bakiyelerini izleyen bir Windows masaüstü uygulaması, ve **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, görsel, sohbet ve ses
 modellerini yerelde çalıştıran taşınabilir bir stüdyo.
 
 ### Günlük iş

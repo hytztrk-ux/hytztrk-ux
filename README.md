@@ -18,6 +18,16 @@
   <a href="https://github.com/hytztrk-ux/neatly"><img src="assets/card-neatly.svg" alt="neatly: rule-based file organizer. Preview first, undo anything." width="32%"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/hytztrk-ux/redactly"><img src="assets/card-redactly.svg" alt="redactly: masks personal data in AI requests, locally." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/fitcheck"><img src="assets/card-fitcheck.svg" alt="fitcheck: which local AI models fit this machine." width="32%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hytztrk-ux/promptcheck"><img src="assets/card-promptcheck.svg" alt="promptcheck: a test runner for prompts." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/askdir"><img src="assets/card-askdir.svg" alt="askdir: ask questions about a folder of documents, locally." width="32%"></a>
+</p>
+
 I run engineering at **[NEXNEXUS](https://nexnexus.com)**, where we build enterprise software,
 including our own ERP platform, and the integrations around it. At **[BlackFlagBytes](https://www.blackflagbytes.com)** I design
 games. In between, I write small tools I wanted to exist and publish them here.
@@ -41,12 +51,17 @@ The details stay under wraps until it is ready. It is the thing I am most impati
 | **[leafcut](https://github.com/hytztrk-ux/leafcut)** | Merge, split, rotate and compress PDFs from a desktop app or the terminal | PDF chores should not require uploading a contract to a website |
 | **[watchpost](https://github.com/hytztrk-ux/watchpost)** | Uptime checks for sites, ports and TLS certificates, with alerts and a status page | Monitoring a small server should not cost more memory than the server has to spare |
 | **[neatly](https://github.com/hytztrk-ux/neatly)** | A file organizer driven by a few TOML rules | Tidying Downloads is only safe if you can preview it first and undo it afterwards |
+| **[redactly](https://github.com/hytztrk-ux/redactly)** | A local proxy that masks personal data in AI API requests and puts it back in the reply | A customer's ID number or IBAN should not leave the building because someone pasted it into a prompt |
+| **[fitcheck](https://github.com/hytztrk-ux/fitcheck)** | Reads your RAM, CPU and GPU and says which local models will run, then measures the speed | "Will this model run on my machine?" deserves an answer before a 20 GB download |
+| **[promptcheck](https://github.com/hytztrk-ux/promptcheck)** | A test runner for prompts: expectations in one TOML file, run against several models | A prompt that worked yesterday should fail loudly in CI when the model changes |
+| **[askdir](https://github.com/hytztrk-ux/askdir)** | Indexes a folder into one SQLite file and answers questions about it with a local model, with citations | Asking your own documents a question should not mean uploading them |
 
-All three are written in Rust, MIT licensed, documented in English and Turkish, and ship prebuilt binaries
-for Linux, macOS and Windows.
+All of them are written in Rust, MIT licensed and documented in English and Turkish. leafcut, watchpost
+and neatly ship prebuilt binaries for Linux, macOS and Windows; the four newer tools build from source for now.
 
-Also here: **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, a portable studio for
-running image, chat and speech models locally.
+Also here: **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)**, a Windows desktop monitor for AI
+subscriptions, quotas and API balances, and **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, a portable studio
+for running image, chat and speech models locally.
 
 ### Day to day
 
