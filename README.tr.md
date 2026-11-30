@@ -21,11 +21,13 @@
 <p align="center">
   <a href="https://github.com/hytztrk-ux/redactly/blob/main/README.tr.md"><img src="assets/card-redactly.svg" alt="redactly: yapay zekâ isteklerindeki kişisel veriyi yerelde maskeler." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/fitcheck/blob/main/README.tr.md"><img src="assets/card-fitcheck.svg" alt="fitcheck: bu makinede hangi yerel model çalışır." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/spokenly/blob/main/README.tr.md"><img src="assets/card-spokenly.svg" alt="spokenly: ses ve videoyu çevrimdışı metne döker." width="32%"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/hytztrk-ux/promptcheck/blob/main/README.tr.md"><img src="assets/card-promptcheck.svg" alt="promptcheck: prompt'lar için test aracı." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/askdir/blob/main/README.tr.md"><img src="assets/card-askdir.svg" alt="askdir: bir klasördeki belgelere yerelde soru sorun." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/moot/blob/main/README.tr.md"><img src="assets/card-moot.svg" alt="moot: yapay zekâ modelleri bir soruyu takımlar hâlinde tartışır, raporu başkan yazar." width="32%"></a>
 </p>
 
 **[NEXNEXUS](https://nexnexus.com)**'ta mühendisliği yönetiyorum; kendi ERP platformumuz dahil kurumsal yazılım ve
@@ -53,11 +55,13 @@ Ayrıntılar hazır olana kadar bizde kalıyor. Göstermek için en çok sabırs
 | **[neatly](https://github.com/hytztrk-ux/neatly/blob/main/README.tr.md)** | Birkaç TOML kuralıyla çalışan dosya düzenleyici | İndirilenler klasörünü toplamak, ancak önce önizleyip sonra geri alabiliyorsanız güvenlidir |
 | **[redactly](https://github.com/hytztrk-ux/redactly/blob/main/README.tr.md)** | Yapay zekâ API isteklerindeki kişisel veriyi maskeleyen, cevapta geri yerine koyan yerel bir vekil sunucu | Bir müşterinin T.C. kimlik numarası ya da IBAN'ı, biri prompt'a yapıştırdı diye şirketten çıkmamalı |
 | **[fitcheck](https://github.com/hytztrk-ux/fitcheck/blob/main/README.tr.md)** | RAM, işlemci ve ekran kartınıza bakıp hangi yerel modellerin çalışacağını söyler, hızını ölçer | "Bu model bende çalışır mı?" sorusunun cevabı 20 GB indirmeden önce bilinmeli |
+| **[spokenly](https://github.com/hytztrk-ux/spokenly/blob/main/README.tr.md)** | Ses ve video dosyalarını bilgisayarınızda metne ve altyazıya döker (txt, srt, vtt, json) | Bir toplantı kaydını yazıya dökmek için onu bir web sitesine yüklemek zorunda kalmamalısınız |
 | **[promptcheck](https://github.com/hytztrk-ux/promptcheck/blob/main/README.tr.md)** | Prompt'lar için test aracı: beklentiler tek bir TOML dosyasında, birden çok modele karşı çalışır | Dün çalışan bir prompt, model değişince CI'da açıkça kırılmalı |
 | **[askdir](https://github.com/hytztrk-ux/askdir/blob/main/README.tr.md)** | Bir klasörü tek bir SQLite dosyasına indeksler, yerel modelle kaynak göstererek soruları cevaplar | Kendi belgelerinize soru sormak için onları bir yere yüklemeniz gerekmemeli |
+| **[moot](https://github.com/hytztrk-ux/moot/blob/main/README.tr.md)** | Birden çok yapay zekâ modelini takımlar hâlinde, turlarla tartıştırır; sonuç raporunu başkan model yazar | Zor bir soruda tek bir modelin ilk cevabı yerine, birbirini sınayan birkaç görüşün vardığı sonucu görmek için |
 
 Hepsi Rust ile yazıldı, MIT lisanslı, İngilizce ve Türkçe belgeli. leafcut, watchpost ve neatly için Linux,
-macOS ve Windows'ta hazır derlenmiş sürümler var; yeni dört araç şimdilik kaynaktan derleniyor.
+macOS ve Windows'ta hazır derlenmiş sürümler var; yeni altı araç şimdilik kaynaktan derleniyor.
 
 Ayrıca: **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)**, yapay zekâ aboneliklerini, kotaları ve API
 bakiyelerini izleyen bir Windows masaüstü uygulaması, ve **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, görsel, sohbet ve ses
