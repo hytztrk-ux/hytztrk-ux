@@ -60,8 +60,8 @@ The details stay under wraps until it is ready. It is the thing I am most impati
 | **[askdir](https://github.com/hytztrk-ux/askdir)** | Indexes a folder into one SQLite file and answers questions about it with a local model, with citations | Asking your own documents a question should not mean uploading them |
 | **[moot](https://github.com/hytztrk-ux/moot)** | Several AI models argue a question in teams and rounds, and a chair model writes the report | On a hard question, one model's first answer is worth less than what several come to after testing each other |
 
-All of them are written in Rust, MIT licensed and documented in English and Turkish. leafcut, watchpost
-and neatly ship prebuilt binaries for Linux, macOS and Windows; the six newer tools build from source for now.
+All of them are written in Rust, MIT licensed, documented in English and Turkish, and ship prebuilt binaries
+for Linux, macOS and Windows.
 
 Also here: **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)**, a Windows desktop monitor for AI
 subscriptions, quotas and API balances, and **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, a portable studio

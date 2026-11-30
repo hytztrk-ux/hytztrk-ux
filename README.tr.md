@@ -60,8 +60,8 @@ Ayrıntılar hazır olana kadar bizde kalıyor. Göstermek için en çok sabırs
 | **[askdir](https://github.com/hytztrk-ux/askdir/blob/main/README.tr.md)** | Bir klasörü tek bir SQLite dosyasına indeksler, yerel modelle kaynak göstererek soruları cevaplar | Kendi belgelerinize soru sormak için onları bir yere yüklemeniz gerekmemeli |
 | **[moot](https://github.com/hytztrk-ux/moot/blob/main/README.tr.md)** | Birden çok yapay zekâ modelini takımlar hâlinde, turlarla tartıştırır; sonuç raporunu başkan model yazar | Zor bir soruda tek bir modelin ilk cevabı yerine, birbirini sınayan birkaç görüşün vardığı sonucu görmek için |
 
-Hepsi Rust ile yazıldı, MIT lisanslı, İngilizce ve Türkçe belgeli. leafcut, watchpost ve neatly için Linux,
-macOS ve Windows'ta hazır derlenmiş sürümler var; yeni altı araç şimdilik kaynaktan derleniyor.
+Hepsi Rust ile yazıldı, MIT lisanslı, İngilizce ve Türkçe belgeli; Linux, macOS ve Windows için hazır
+derlenmiş sürümleri var.
 
 Ayrıca: **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)**, yapay zekâ aboneliklerini, kotaları ve API
 bakiyelerini izleyen bir Windows masaüstü uygulaması, ve **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, görsel, sohbet ve ses
