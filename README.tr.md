@@ -27,11 +27,11 @@
 <p align="center">
   <a href="https://github.com/hytztrk-ux/promptcheck/blob/main/README.tr.md"><img src="assets/card-promptcheck.svg" alt="promptcheck: prompt'lar için test aracı." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/askdir/blob/main/README.tr.md"><img src="assets/card-askdir.svg" alt="askdir: bir klasördeki belgelere yerelde soru sorun." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/moot/blob/main/README.tr.md"><img src="assets/card-moot.svg" alt="moot: yapay zekâ modelleri bir soruyu takımlar hâlinde tartışır, raporu başkan yazar." width="32%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/hytztrk-ux/moot/blob/main/README.tr.md"><img src="assets/card-moot.svg" alt="moot: yapay zekâ modelleri bir soruyu takımlar hâlinde tartışır, raporu başkan yazar." width="32%"></a>
-  <a href="https://github.com/hytztrk-ux/AI-PULSE"><img src="assets/card-aipulse.svg" alt="AI Pulse: yapay zekâ limitleriniz, kotalarınız ve bakiyeleriniz tek bir masaüstü aracında." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/AI-PULSE"><img src="assets/card-aipulse-wide.svg" alt="AI Pulse: yapay zekâ limitleriniz, kotalarınız ve bakiyeleriniz tek bir masaüstü aracında." width="97%"></a>
 </p>
 
 **[NEXNEXUS](https://nexnexus.com)**'ta mühendisliği yönetiyorum; kendi ERP platformumuz dahil kurumsal yazılım ve

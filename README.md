@@ -27,11 +27,11 @@
 <p align="center">
   <a href="https://github.com/hytztrk-ux/promptcheck"><img src="assets/card-promptcheck.svg" alt="promptcheck: a test runner for prompts." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/askdir"><img src="assets/card-askdir.svg" alt="askdir: ask questions about a folder of documents, locally." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/moot"><img src="assets/card-moot.svg" alt="moot: AI models argue a question in teams; a chair model writes the report." width="32%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/hytztrk-ux/moot"><img src="assets/card-moot.svg" alt="moot: AI models argue a question in teams; a chair model writes the report." width="32%"></a>
-  <a href="https://github.com/hytztrk-ux/AI-PULSE"><img src="assets/card-aipulse.svg" alt="AI Pulse: your AI limits, quotas and balances in one desktop widget." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/AI-PULSE"><img src="assets/card-aipulse-wide.svg" alt="AI Pulse: your AI limits, quotas and balances in one desktop widget." width="97%"></a>
 </p>
 
 I run engineering at **[NEXNEXUS](https://nexnexus.com)**, where we build enterprise software,

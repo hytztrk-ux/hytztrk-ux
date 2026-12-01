@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210" role="img" aria-label="AI Pulse: your AI limits, quotas and balances in one desktop widget.">
-  <rect x="1" y="1" width="398" height="208" rx="16" fill="#11161d" stroke="#2f3a47" stroke-width="2"/>
-  <g transform="translate(28 26)"><circle cx="28" cy="28" r="28" fill="#e7e9ee"/><path d="M11 29.5h8.5l4-10.5 7 20 4.5-9.5H45" fill="none" stroke="#11161d" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <text x="28" y="118" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#f1f4f8" letter-spacing="-0.6">AI Pulse</text>
-  <text x="28" y="146" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#a3adba">Your AI limits, quotas and balances.</text>
-  <text x="28" y="167" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#a3adba">One small widget on the desktop.</text>
-  <text x="28" y="192" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#a3adba" opacity="0.75" letter-spacing="1.4">TAURI + RUST · WINDOWS APP · MIT</text>
-</svg>
