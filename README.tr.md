@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hytztrk-ux/AI-PULSE"><img src="assets/card-aipulse-wide.svg" alt="AI Pulse: yapay zekâ limitleriniz, kotalarınız ve bakiyeleriniz tek bir masaüstü aracında." width="97%"></a>
+  <a href="https://github.com/hytztrk-ux/ai-pulse/blob/main/README.tr.md"><img src="assets/card-aipulse-wide.svg" alt="AI Pulse: yapay zekâ limitleriniz, kotalarınız ve bakiyeleriniz tek bir masaüstü aracında." width="97%"></a>
 </p>
 
 **[NEXNEXUS](https://nexnexus.com)**'ta mühendisliği yönetiyorum; kendi ERP platformumuz dahil kurumsal yazılım ve
