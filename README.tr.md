@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hytztrk-ux">English</a> · <b>Türkçe</b>
+  <a href="https://github.com/hytztrk-ux">English</a> · <b>Türkçe</b> · <a href="https://github.com/hytztrk-ux/hytztrk-ux/blob/main/README.zh-CN.md">简体中文</a>
 </p>
 
 <p align="center">
@@ -65,7 +65,7 @@ Ayrıntılar hazır olana kadar bizde kalıyor. Göstermek için en çok sabırs
 | **[moot](https://github.com/hytztrk-ux/moot/blob/main/README.tr.md)** | Birden çok yapay zekâ modelini takımlar hâlinde, turlarla tartıştırır; sonuç raporunu başkan model yazar | Zor bir soruda tek bir modelin ilk cevabı yerine, birbirini sınayan birkaç görüşün vardığı sonucu görmek için |
 | **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)** | ChatGPT, Claude, Gemini ve diğerlerindeki abonelik limitlerini, kotaları ve API bakiyelerini tek bir Windows masaüstü aracında gösterir | Limitin dolmasına ne kadar kaldığını görmek için on ayrı sekme açmak gerekmemeli |
 
-AI Pulse dışındakilerin hepsi Rust ile yazıldı, İngilizce ve Türkçe belgeli; Linux, macOS ve Windows için
+AI Pulse dışındakilerin hepsi Rust ile yazıldı, İngilizce, Türkçe ve Çince belgeli; Linux, macOS ve Windows için
 hazır derlenmiş sürümleri var. AI Pulse, Tauri ile yazılmış bir Windows uygulaması. Hepsi MIT lisanslı.
 
 Ayrıca: **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, görsel, sohbet ve ses

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="https://github.com/hytztrk-ux/hytztrk-ux/blob/main/README.tr.md">Türkçe</a>
+  <b>English</b> · <a href="https://github.com/hytztrk-ux/hytztrk-ux/blob/main/README.tr.md">Türkçe</a> · <a href="https://github.com/hytztrk-ux/hytztrk-ux/blob/main/README.zh-CN.md">简体中文</a>
 </p>
 
 <p align="center">
@@ -65,7 +65,7 @@ The details stay under wraps until it is ready. It is the thing I am most impati
 | **[moot](https://github.com/hytztrk-ux/moot)** | Several AI models argue a question in teams and rounds, and a chair model writes the report | On a hard question, one model's first answer is worth less than what several come to after testing each other |
 | **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)** | Shows subscription limits, rolling quotas and API balances for ChatGPT, Claude, Gemini and others in one Windows desktop widget | Seeing how much of a limit is left should not take ten browser tabs |
 
-Everything except AI Pulse is written in Rust, documented in English and Turkish, and ships prebuilt
+Everything except AI Pulse is written in Rust, documented in English, Turkish and Chinese, and ships prebuilt
 binaries for Linux, macOS and Windows. AI Pulse is a Windows app built with Tauri. All of it is MIT licensed.
 
 Also here: **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, a portable studio
