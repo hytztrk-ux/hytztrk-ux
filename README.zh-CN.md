@@ -18,30 +18,27 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/hytztrk-ux/moot/blob/main/README.zh-CN.md"><img src="assets/card-moot.svg" alt="moot：多个 AI 模型分组辩论一个问题，由主持模型撰写报告。" width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/askdir/blob/main/README.zh-CN.md"><img src="assets/card-askdir.svg" alt="askdir：在本地向一个文件夹里的文档提问。" width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/redactly/blob/main/README.zh-CN.md"><img src="assets/card-redactly.svg" alt="redactly：在本地为 AI 请求遮蔽个人数据。" width="32%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hytztrk-ux/fitcheck/blob/main/README.zh-CN.md"><img src="assets/card-fitcheck.svg" alt="fitcheck：这台机器能跑哪些本地模型。" width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/promptcheck/blob/main/README.zh-CN.md"><img src="assets/card-promptcheck.svg" alt="promptcheck：提示词测试工具。" width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/contextdiet"><img src="assets/card-contextdiet.svg" alt="contextdiet：精简 Claude Code 每一轮都要加载的内容，可撤销。" width="32%"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/hytztrk-ux/leafcut/blob/main/README.zh-CN.md"><img src="assets/card-leafcut.svg" alt="leafcut：离线 PDF 工具箱。" width="32%"></a>
-  <a href="https://github.com/hytztrk-ux/watchpost/blob/main/README.zh-CN.md"><img src="assets/card-watchpost.svg" alt="watchpost：单文件可用性监控。" width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/spokenly/blob/main/README.zh-CN.md"><img src="assets/card-spokenly.svg" alt="spokenly：离线转写音频和视频。" width="32%"></a>
   <a href="https://github.com/hytztrk-ux/neatly/blob/main/README.zh-CN.md"><img src="assets/card-neatly.svg" alt="neatly：基于规则的文件整理工具。" width="32%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/hytztrk-ux/redactly/blob/main/README.zh-CN.md"><img src="assets/card-redactly.svg" alt="redactly：在本地为 AI 请求遮蔽个人数据。" width="32%"></a>
-  <a href="https://github.com/hytztrk-ux/fitcheck/blob/main/README.zh-CN.md"><img src="assets/card-fitcheck.svg" alt="fitcheck：这台机器能跑哪些本地模型。" width="32%"></a>
-  <a href="https://github.com/hytztrk-ux/spokenly/blob/main/README.zh-CN.md"><img src="assets/card-spokenly.svg" alt="spokenly：离线转写音频和视频。" width="32%"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/hytztrk-ux/promptcheck/blob/main/README.zh-CN.md"><img src="assets/card-promptcheck.svg" alt="promptcheck：提示词测试工具。" width="32%"></a>
-  <a href="https://github.com/hytztrk-ux/askdir/blob/main/README.zh-CN.md"><img src="assets/card-askdir.svg" alt="askdir：在本地向一个文件夹里的文档提问。" width="32%"></a>
-  <a href="https://github.com/hytztrk-ux/moot/blob/main/README.zh-CN.md"><img src="assets/card-moot.svg" alt="moot：多个 AI 模型分组辩论一个问题，由主持模型撰写报告。" width="32%"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/hytztrk-ux/contextdiet"><img src="assets/card-contextdiet.svg" alt="contextdiet：精简 Claude Code 每一轮都要加载的内容，可撤销。" width="48%"></a>
-  <a href="https://github.com/hytztrk-ux/rust-cop/blob/main/README.zh-CN.md"><img src="assets/card-rust-cop.svg" alt="Rust Cop：用 Rust 和 Bevy 编写的轨道光枪射击游戏，公开测试版。" width="48%"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/hytztrk-ux/ai-pulse/blob/main/README.zh-CN.md"><img src="assets/card-aipulse-wide.svg" alt="AI Pulse：一个桌面小组件，显示你的 AI 额度、配额和余额。" width="97%"></a>
+  <a href="https://github.com/hytztrk-ux/watchpost/blob/main/README.zh-CN.md"><img src="assets/card-watchpost.svg" alt="watchpost：单文件可用性监控。" width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/ai-pulse/blob/main/README.zh-CN.md"><img src="assets/card-aipulse.svg" alt="AI Pulse：一个桌面小组件，显示你的 AI 额度、配额和余额。" width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/rust-cop/blob/main/README.zh-CN.md"><img src="assets/card-rust-cop.svg" alt="Rust Cop：用 Rust 和 Bevy 编写的轨道光枪射击游戏，公开测试版。" width="32%"></a>
 </p>
 
 我在 **[NEXNEXUS](https://nexnexus.com)** 负责技术，我们在那里开发企业软件以及围绕它的各种集成。在 **[BlackFlagBytes](https://www.blackflagbytes.com)** 我做游戏设计，第一款可以玩的是 **[Rust Cop](https://github.com/hytztrk-ux/rust-cop/blob/main/README.zh-CN.md)**。其余时间，我写一些自己一直想要的小工具，并发布在这里。
@@ -63,17 +60,17 @@
 
 | | 它是什么 | 为什么做它 |
 |---|---|---|
-| **[leafcut](https://github.com/hytztrk-ux/leafcut/blob/main/README.zh-CN.md)** | 在桌面应用或终端中合并、拆分、旋转和压缩 PDF | 处理 PDF 不应该需要把合同上传到某个网站 |
-| **[watchpost](https://github.com/hytztrk-ux/watchpost/blob/main/README.zh-CN.md)** | 检查网站、端口和 TLS 证书的可用性，带告警和状态页 | 监控一台小服务器，不应该占用比服务器剩余还多的内存 |
-| **[neatly](https://github.com/hytztrk-ux/neatly/blob/main/README.zh-CN.md)** | 由几条 TOML 规则驱动的文件整理工具 | 只有能先预览、事后能撤销，整理下载文件夹才是安全的 |
+| **[moot](https://github.com/hytztrk-ux/moot/blob/main/README.zh-CN.md)** | 多个 AI 模型分组、分轮次辩论一个问题，由主持模型撰写报告 | 在难题上，一个模型的第一反应，不如几个模型互相检验之后得出的结论 |
+| **[askdir](https://github.com/hytztrk-ux/askdir/blob/main/README.zh-CN.md)** | 把一个文件夹索引到单个 SQLite 文件里，用本地模型回答相关问题并给出出处 | 向自己的文档提问，不应该意味着要把它们上传 |
 | **[redactly](https://github.com/hytztrk-ux/redactly/blob/main/README.zh-CN.md)** | 一个本地代理，在 AI API 请求中遮蔽个人数据，并在回复中还原 | 客户的身份证号或银行账号，不应该因为有人把它贴进提示词就离开公司 |
 | **[fitcheck](https://github.com/hytztrk-ux/fitcheck/blob/main/README.zh-CN.md)** | 读取你的内存、CPU 和 GPU，告诉你哪些本地模型能运行，并实测速度 | “这个模型在我的机器上能跑吗？”应该在下载 20 GB 之前就有答案 |
-| **[spokenly](https://github.com/hytztrk-ux/spokenly/blob/main/README.zh-CN.md)** | 在你自己的机器上把音频和视频转写成文本和字幕（txt、srt、vtt、json） | 把会议录音转成文字，不应该需要上传到某个网站 |
 | **[promptcheck](https://github.com/hytztrk-ux/promptcheck/blob/main/README.zh-CN.md)** | 提示词的测试工具：预期写在一个 TOML 文件里，在多个模型上运行 | 昨天还好用的提示词，在模型变化时应该在 CI 里明确地失败 |
-| **[askdir](https://github.com/hytztrk-ux/askdir/blob/main/README.zh-CN.md)** | 把一个文件夹索引到单个 SQLite 文件里，用本地模型回答相关问题并给出出处 | 向自己的文档提问，不应该意味着要把它们上传 |
-| **[moot](https://github.com/hytztrk-ux/moot/blob/main/README.zh-CN.md)** | 多个 AI 模型分组、分轮次辩论一个问题，由主持模型撰写报告 | 在难题上，一个模型的第一反应，不如几个模型互相检验之后得出的结论 |
-| **[AI Pulse](https://github.com/hytztrk-ux/ai-pulse/blob/main/README.zh-CN.md)** | 在一个 Windows 桌面小组件中显示 ChatGPT、Claude、Gemini 等的订阅额度、滚动配额和 API 余额 | 查看还剩多少额度，不应该需要打开十个浏览器标签页 |
 | **[contextdiet](https://github.com/hytztrk-ux/contextdiet)** | 找出 Claude Code 每一轮都会加载的技能、插件、MCP 服务器和记忆文件，为当前项目关闭用不到的部分，带备份和撤销 | 一个 PHP 技能包，不应该在 Rust 项目的每条消息里消耗 token |
+| **[leafcut](https://github.com/hytztrk-ux/leafcut/blob/main/README.zh-CN.md)** | 在桌面应用或终端中合并、拆分、旋转和压缩 PDF | 处理 PDF 不应该需要把合同上传到某个网站 |
+| **[spokenly](https://github.com/hytztrk-ux/spokenly/blob/main/README.zh-CN.md)** | 在你自己的机器上把音频和视频转写成文本和字幕（txt、srt、vtt、json） | 把会议录音转成文字，不应该需要上传到某个网站 |
+| **[neatly](https://github.com/hytztrk-ux/neatly/blob/main/README.zh-CN.md)** | 由几条 TOML 规则驱动的文件整理工具 | 只有能先预览、事后能撤销，整理下载文件夹才是安全的 |
+| **[watchpost](https://github.com/hytztrk-ux/watchpost/blob/main/README.zh-CN.md)** | 检查网站、端口和 TLS 证书的可用性，带告警和状态页 | 监控一台小服务器，不应该占用比服务器剩余还多的内存 |
+| **[AI Pulse](https://github.com/hytztrk-ux/ai-pulse/blob/main/README.zh-CN.md)** | 在一个 Windows 桌面小组件中显示 ChatGPT、Claude、Gemini 等的订阅额度、滚动配额和 API 余额 | 查看还剩多少额度，不应该需要打开十个浏览器标签页 |
 | **[Rust Cop](https://github.com/hytztrk-ux/rust-cop/blob/main/README.zh-CN.md)** | BlackFlagBytes 用 Bevy 制作的轨道光枪射击游戏，Windows 公开测试版 | 公开验证：用 Rust 能不能做出一款真正的街机游戏 |
 
 </details>

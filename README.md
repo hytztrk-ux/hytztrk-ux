@@ -18,30 +18,27 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/hytztrk-ux/moot"><img src="assets/card-moot.svg" alt="moot: AI models argue a question in teams; a chair model writes the report." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/askdir"><img src="assets/card-askdir.svg" alt="askdir: ask questions about a folder of documents, locally." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/redactly"><img src="assets/card-redactly.svg" alt="redactly: masks personal data in AI requests, locally." width="32%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hytztrk-ux/fitcheck"><img src="assets/card-fitcheck.svg" alt="fitcheck: which local AI models fit this machine." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/promptcheck"><img src="assets/card-promptcheck.svg" alt="promptcheck: a test runner for prompts." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/contextdiet"><img src="assets/card-contextdiet.svg" alt="contextdiet: trims what Claude Code loads on every turn, with an undo." width="32%"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/hytztrk-ux/leafcut"><img src="assets/card-leafcut.svg" alt="leafcut: offline PDF toolkit. Merge, split, rotate, compress." width="32%"></a>
-  <a href="https://github.com/hytztrk-ux/watchpost"><img src="assets/card-watchpost.svg" alt="watchpost: uptime monitor in one binary, with alerts and a built-in status page." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/spokenly"><img src="assets/card-spokenly.svg" alt="spokenly: offline transcription of audio and video." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/neatly"><img src="assets/card-neatly.svg" alt="neatly: rule-based file organizer. Preview first, undo anything." width="32%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/hytztrk-ux/redactly"><img src="assets/card-redactly.svg" alt="redactly: masks personal data in AI requests, locally." width="32%"></a>
-  <a href="https://github.com/hytztrk-ux/fitcheck"><img src="assets/card-fitcheck.svg" alt="fitcheck: which local AI models fit this machine." width="32%"></a>
-  <a href="https://github.com/hytztrk-ux/spokenly"><img src="assets/card-spokenly.svg" alt="spokenly: offline transcription of audio and video." width="32%"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/hytztrk-ux/promptcheck"><img src="assets/card-promptcheck.svg" alt="promptcheck: a test runner for prompts." width="32%"></a>
-  <a href="https://github.com/hytztrk-ux/askdir"><img src="assets/card-askdir.svg" alt="askdir: ask questions about a folder of documents, locally." width="32%"></a>
-  <a href="https://github.com/hytztrk-ux/moot"><img src="assets/card-moot.svg" alt="moot: AI models argue a question in teams; a chair model writes the report." width="32%"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/hytztrk-ux/contextdiet"><img src="assets/card-contextdiet.svg" alt="contextdiet: trims what Claude Code loads on every turn, with an undo." width="48%"></a>
-  <a href="https://github.com/hytztrk-ux/rust-cop"><img src="assets/card-rust-cop.svg" alt="Rust Cop: an on-rails light-gun shooter in Rust and Bevy. Open beta." width="48%"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/hytztrk-ux/AI-PULSE"><img src="assets/card-aipulse-wide.svg" alt="AI Pulse: your AI limits, quotas and balances in one desktop widget." width="97%"></a>
+  <a href="https://github.com/hytztrk-ux/watchpost"><img src="assets/card-watchpost.svg" alt="watchpost: uptime monitor in one binary, with alerts and a built-in status page." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/AI-PULSE"><img src="assets/card-aipulse.svg" alt="AI Pulse: your AI limits, quotas and balances in one desktop widget." width="32%"></a>
+  <a href="https://github.com/hytztrk-ux/rust-cop"><img src="assets/card-rust-cop.svg" alt="Rust Cop: an on-rails light-gun shooter in Rust and Bevy. Open beta." width="32%"></a>
 </p>
 
 I run engineering at **[NEXNEXUS](https://nexnexus.com)**, where we build enterprise software and the integrations
@@ -67,17 +64,17 @@ The details stay under wraps until it is ready. It is the thing I am most impati
 
 | | What it is | Why it exists |
 |---|---|---|
-| **[leafcut](https://github.com/hytztrk-ux/leafcut)** | Merge, split, rotate and compress PDFs from a desktop app or the terminal | PDF chores should not require uploading a contract to a website |
-| **[watchpost](https://github.com/hytztrk-ux/watchpost)** | Uptime checks for sites, ports and TLS certificates, with alerts and a status page | Monitoring a small server should not cost more memory than the server has to spare |
-| **[neatly](https://github.com/hytztrk-ux/neatly)** | A file organizer driven by a few TOML rules | Tidying Downloads is only safe if you can preview it first and undo it afterwards |
+| **[moot](https://github.com/hytztrk-ux/moot)** | Several AI models argue a question in teams and rounds, and a chair model writes the report | On a hard question, one model's first answer is worth less than what several come to after testing each other |
+| **[askdir](https://github.com/hytztrk-ux/askdir)** | Indexes a folder into one SQLite file and answers questions about it with a local model, with citations | Asking your own documents a question should not mean uploading them |
 | **[redactly](https://github.com/hytztrk-ux/redactly)** | A local proxy that masks personal data in AI API requests and puts it back in the reply | A customer's ID number or IBAN should not leave the building because someone pasted it into a prompt |
 | **[fitcheck](https://github.com/hytztrk-ux/fitcheck)** | Reads your RAM, CPU and GPU and says which local models will run, then measures the speed | "Will this model run on my machine?" deserves an answer before a 20 GB download |
-| **[spokenly](https://github.com/hytztrk-ux/spokenly)** | Transcribes audio and video files to text and subtitles (txt, srt, vtt, json) on your own machine | Getting a meeting recording into text should not require uploading it to a website |
 | **[promptcheck](https://github.com/hytztrk-ux/promptcheck)** | A test runner for prompts: expectations in one TOML file, run against several models | A prompt that worked yesterday should fail loudly in CI when the model changes |
-| **[askdir](https://github.com/hytztrk-ux/askdir)** | Indexes a folder into one SQLite file and answers questions about it with a local model, with citations | Asking your own documents a question should not mean uploading them |
-| **[moot](https://github.com/hytztrk-ux/moot)** | Several AI models argue a question in teams and rounds, and a chair model writes the report | On a hard question, one model's first answer is worth less than what several come to after testing each other |
-| **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)** | Shows subscription limits, rolling quotas and API balances for ChatGPT, Claude, Gemini and others in one Windows desktop widget | Seeing how much of a limit is left should not take ten browser tabs |
 | **[contextdiet](https://github.com/hytztrk-ux/contextdiet)** | Finds the skills, plugins, MCP servers and memory files Claude Code loads on every turn, and switches off what a project does not need, with a backup and an undo | A PHP skill pack should not cost tokens on every message of a Rust project |
+| **[leafcut](https://github.com/hytztrk-ux/leafcut)** | Merge, split, rotate and compress PDFs from a desktop app or the terminal | PDF chores should not require uploading a contract to a website |
+| **[spokenly](https://github.com/hytztrk-ux/spokenly)** | Transcribes audio and video files to text and subtitles (txt, srt, vtt, json) on your own machine | Getting a meeting recording into text should not require uploading it to a website |
+| **[neatly](https://github.com/hytztrk-ux/neatly)** | A file organizer driven by a few TOML rules | Tidying Downloads is only safe if you can preview it first and undo it afterwards |
+| **[watchpost](https://github.com/hytztrk-ux/watchpost)** | Uptime checks for sites, ports and TLS certificates, with alerts and a status page | Monitoring a small server should not cost more memory than the server has to spare |
+| **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)** | Shows subscription limits, rolling quotas and API balances for ChatGPT, Claude, Gemini and others in one Windows desktop widget | Seeing how much of a limit is left should not take ten browser tabs |
 | **[Rust Cop](https://github.com/hytztrk-ux/rust-cop)** | An on-rails light-gun shooter built with Bevy at BlackFlagBytes, now in open beta for Windows | To find out, in public, whether a real arcade game can be made in Rust |
 
 </details>
