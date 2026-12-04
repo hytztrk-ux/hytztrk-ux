@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <b>十二个在你自己机器上运行的开源工具：不需要服务器，不需要账号，不上传任何东西。</b><br>
-  如果某个工具帮你省下了一个下午，点个 ⭐ 能让更多人找到它。
+  <b>十一个开源工具和一款游戏，都为在你自己的机器上运行而写。</b><br>
+  如果其中某个帮你省下了一个下午，点个 ⭐ 能让更多人找到它。
 </p>
 
 <p align="center">
@@ -44,9 +44,9 @@
   <a href="https://github.com/hytztrk-ux/ai-pulse/blob/main/README.zh-CN.md"><img src="assets/card-aipulse-wide.svg" alt="AI Pulse：一个桌面小组件，显示你的 AI 额度、配额和余额。" width="97%"></a>
 </p>
 
-我在 **[NEXNEXUS](https://nexnexus.com)** 负责技术，我们在那里开发企业软件，包括自研的 ERP 平台以及围绕它的各种集成。在 **[BlackFlagBytes](https://www.blackflagbytes.com)** 我做游戏设计。其余时间，我写一些自己一直想要的小工具，并发布在这里。
+我在 **[NEXNEXUS](https://nexnexus.com)** 负责技术，我们在那里开发企业软件以及围绕它的各种集成。在 **[BlackFlagBytes](https://www.blackflagbytes.com)** 我做游戏设计，第一款可以玩的是 **[Rust Cop](https://github.com/hytztrk-ux/rust-cop/blob/main/README.zh-CN.md)**。其余时间，我写一些自己一直想要的小工具，并发布在这里。
 
-这些工具有一个共同点：轻量，一套代码跑在多个平台上，不需要服务器，也不需要注册账号就能用。
+这些工具有一个共同点：轻量，一套代码跑在多个平台上，不需要专门的服务器就能用。
 
 ### 正在开发：ORENA
 
@@ -57,6 +57,9 @@
 在准备好之前，细节暂不公开。这是我最迫不及待想展示的东西。
 
 ### 开源项目
+
+<details>
+<summary><b>每个项目做什么，为什么做</b></summary>
 
 | | 它是什么 | 为什么做它 |
 |---|---|---|
@@ -73,15 +76,17 @@
 | **[contextdiet](https://github.com/hytztrk-ux/contextdiet)** | 找出 Claude Code 每一轮都会加载的技能、插件、MCP 服务器和记忆文件，为当前项目关闭用不到的部分，带备份和撤销 | 一个 PHP 技能包，不应该在 Rust 项目的每条消息里消耗 token |
 | **[Rust Cop](https://github.com/hytztrk-ux/rust-cop/blob/main/README.zh-CN.md)** | BlackFlagBytes 用 Bevy 制作的轨道光枪射击游戏，Windows 公开测试版 | 公开验证：用 Rust 能不能做出一款真正的街机游戏 |
 
+</details>
+
 这些工具用 Rust 编写，提供英文和土耳其文文档（大多数也有中文），并为 Linux、macOS 和 Windows 提供预编译二进制文件。AI Pulse（Tauri）和 Rust Cop（Bevy）目前是 Windows 应用。全部采用 MIT 许可证。
 
 另外还有：**[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**，一个便携式工作室，用于在本地运行图像、对话和语音模型。
 
 ### 日常工作
 
-- **企业系统。** 我们自主开发的 ERP 平台、后端服务，以及把它们与其他一切连接起来的 REST 和 SOAP 集成。在此之前，我多年从事 Canias ERP 和 TROIA 相关工作。
+- **企业系统。** ORENA、它背后的后端服务，以及把它们与其他一切连接起来的 REST 和 SOAP 集成。在此之前，我多年从事 Canias ERP 和 TROIA 相关工作。
 - **跨平台产品。** 用同一套代码构建桌面和服务器软件，主要使用 Go、Rust、Tauri 2 和 PostgreSQL。
-- **游戏。** 在 BlackFlagBytes 做设计和工具开发。
+- **游戏。** 在 BlackFlagBytes 做设计和工具开发，使用 Rust 和 Bevy。
 - **本地 AI。** 在你自己的硬件上运行的模型和工具。
 
 离开键盘时：收藏和弹奏电吉他。
@@ -90,8 +95,9 @@
 
 <table>
   <tr><td><b>语言</b></td><td>Rust · Go · JavaScript</td></tr>
-  <tr><td><b>桌面与运行时</b></td><td>Tauri 2 · Node.js</td></tr>
+  <tr><td><b>桌面与运行时</b></td><td>Tauri 2 · Vue · Node.js</td></tr>
+  <tr><td><b>游戏</b></td><td>Bevy</td></tr>
   <tr><td><b>数据与集成</b></td><td>PostgreSQL · SQLite · REST / JSON · SOAP / XML</td></tr>
 </table>
 
-<p align="center"><sub>安卡拉</sub></p>
+<p align="center"><sub>安卡拉 · 工作联系：<a href="mailto:hayati.ozturk@nexnexus.com">hayati.ozturk@nexnexus.com</a></sub></p>

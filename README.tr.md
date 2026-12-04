@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <b>Kendi makinende çalışan on iki açık kaynak araç: sunucu yok, hesap yok, yükleme yok.</b><br>
-  Birini işine yarar bulursan bir ⭐ başkalarının da bulmasına yardım eder.
+  <b>Kendi makinende çalışmak için yazılmış on bir açık kaynak araç ve bir oyun.</b><br>
+  Biri sana bir öğleden sonra kazandırırsa, bir ⭐ başkalarının da bulmasına yardım eder.
 </p>
 
 <p align="center">
@@ -44,12 +44,12 @@
   <a href="https://github.com/hytztrk-ux/ai-pulse/blob/main/README.tr.md"><img src="assets/card-aipulse-wide.svg" alt="AI Pulse: yapay zekâ limitleriniz, kotalarınız ve bakiyeleriniz tek bir masaüstü aracında." width="97%"></a>
 </p>
 
-**[NEXNEXUS](https://nexnexus.com)**'ta mühendisliği yönetiyorum; kendi ERP platformumuz dahil kurumsal yazılım ve
-bunları birbirine bağlayan entegrasyonlar geliştiriyoruz. **[BlackFlagBytes](https://www.blackflagbytes.com)**'ta
-oyun tasarlıyorum. Arada, var olmasını istediğim küçük araçları yazıp burada yayınlıyorum.
+**[NEXNEXUS](https://nexnexus.com)**'ta mühendisliği yönetiyorum; kurumsal yazılım ve onu her şeye bağlayan
+entegrasyonlar geliştiriyoruz. **[BlackFlagBytes](https://www.blackflagbytes.com)**'ta oyun tasarlıyorum;
+oynanabilen ilki **[Rust Cop](https://github.com/hytztrk-ux/rust-cop/blob/main/README.tr.md)**. Arada, var olmasını istediğim küçük araçları yazıp burada yayınlıyorum.
 
 Hepsinin ortak noktası aynı tercih: hafif, tek kod tabanıyla her platformda çalışan ve işe yaraması için
-sunucu ya da hesap gerektirmeyen yazılım.
+ayrı bir sunucu gerektirmeyen yazılım.
 
 ### Şu an üzerinde çalıştığımız: ORENA
 
@@ -61,6 +61,9 @@ yönettiğini ilk ekrandan son rapora kadar yeniden düşünüyor ve NEXNEXUS'ta
 Ayrıntılar hazır olana kadar bizde kalıyor. Göstermek için en çok sabırsızlandığım iş bu.
 
 ### Açık kaynak
+
+<details>
+<summary><b>Her biri ne yapar, neden var</b></summary>
 
 | | Ne yapar | Neden var |
 |---|---|---|
@@ -77,6 +80,8 @@ Ayrıntılar hazır olana kadar bizde kalıyor. Göstermek için en çok sabırs
 | **[contextdiet](https://github.com/hytztrk-ux/contextdiet/blob/main/README.tr.md)** | Claude Code'un her turda yüklediği skill, eklenti, MCP sunucusu ve hafıza dosyalarını bulur; projenin ihtiyaç duymadıklarını yedek alıp geri alınabilir şekilde kapatır | Bir PHP skill paketi, Rust projesindeki her mesajda token yememeli |
 | **[Rust Cop](https://github.com/hytztrk-ux/rust-cop/blob/main/README.tr.md)** | BlackFlagBytes'ta Bevy ile yazılan raylı ışın tabancası oyunu; Windows için açık betada | Gerçek bir salon oyununun Rust ile yapılıp yapılamayacağını herkesin önünde görmek için |
 
+</details>
+
 Araçlar Rust ile yazıldı, İngilizce ve Türkçe belgeli (çoğu Çince de); Linux, macOS ve Windows için hazır
 derlenmiş sürümleri var. AI Pulse (Tauri) ve Rust Cop (Bevy) şimdilik Windows uygulaması. Hepsi MIT lisanslı.
 
@@ -85,9 +90,9 @@ modellerini yerelde çalıştıran taşınabilir bir stüdyo.
 
 ### Günlük iş
 
-- **Kurumsal sistemler.** Kendi geliştirdiğimiz ERP platformu, backend servisleri ve bunları diğer her şeye bağlayan REST ve SOAP entegrasyonları. Öncesinde yıllarca Canias ERP ve TROIA ile çalıştım.
+- **Kurumsal sistemler.** ORENA, arkasındaki backend servisleri ve bunları diğer her şeye bağlayan REST ve SOAP entegrasyonları. Öncesinde yıllarca Canias ERP ve TROIA ile çalıştım.
 - **Çapraz platform ürünler.** Tek kod tabanından masaüstü ve sunucu yazılımı; çoğunlukla Go, Rust, Tauri 2 ve PostgreSQL ile.
-- **Oyun.** BlackFlagBytes'ta tasarım ve araç geliştirme.
+- **Oyun.** BlackFlagBytes'ta tasarım ve araç geliştirme; Rust ve Bevy ile.
 - **Yerel yapay zekâ.** Kendi donanımınızda çalışan modeller ve araçlar.
 
 Klavye başında değilken: elektro gitar koleksiyonu ve müzik.
@@ -96,8 +101,9 @@ Klavye başında değilken: elektro gitar koleksiyonu ve müzik.
 
 <table>
   <tr><td><b>Diller</b></td><td>Rust · Go · JavaScript</td></tr>
-  <tr><td><b>Masaüstü ve çalışma ortamı</b></td><td>Tauri 2 · Node.js</td></tr>
+  <tr><td><b>Masaüstü ve çalışma ortamı</b></td><td>Tauri 2 · Vue · Node.js</td></tr>
+  <tr><td><b>Oyun</b></td><td>Bevy</td></tr>
   <tr><td><b>Veri ve entegrasyon</b></td><td>PostgreSQL · SQLite · REST / JSON · SOAP / XML</td></tr>
 </table>
 
-<p align="center"><sub>Ankara</sub></p>
+<p align="center"><sub>Ankara · iş için: <a href="mailto:hayati.ozturk@nexnexus.com">hayati.ozturk@nexnexus.com</a></sub></p>

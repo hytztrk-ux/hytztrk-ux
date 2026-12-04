@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <b>Twelve open-source tools that run on your own machine: no server, no account, no upload.</b><br>
-  If one saves you an afternoon, a ⭐ helps other people find it.
+  <b>Eleven open-source tools and one game, built to run on your own machine.</b><br>
+  If one of them saves you an afternoon, a ⭐ helps other people find it.
 </p>
 
 <p align="center">
@@ -44,12 +44,12 @@
   <a href="https://github.com/hytztrk-ux/AI-PULSE"><img src="assets/card-aipulse-wide.svg" alt="AI Pulse: your AI limits, quotas and balances in one desktop widget." width="97%"></a>
 </p>
 
-I run engineering at **[NEXNEXUS](https://nexnexus.com)**, where we build enterprise software,
-including our own ERP platform, and the integrations around it. At **[BlackFlagBytes](https://www.blackflagbytes.com)** I design
-games. In between, I write small tools I wanted to exist and publish them here.
+I run engineering at **[NEXNEXUS](https://nexnexus.com)**, where we build enterprise software and the integrations
+around it. At **[BlackFlagBytes](https://www.blackflagbytes.com)** I design games; **[Rust Cop](https://github.com/hytztrk-ux/rust-cop)** is the first one you can play.
+In between, I write small tools I wanted to exist and publish them here.
 
 The common thread is a preference for software that is light, runs on one codebase across platforms, and
-does not need a server or an account to be useful.
+does not need a server of its own to be useful.
 
 ### Now building: ORENA
 
@@ -61,6 +61,9 @@ runs its day, from the first screen to the last report, and building it in-house
 The details stay under wraps until it is ready. It is the thing I am most impatient to show.
 
 ### Open source
+
+<details>
+<summary><b>What each one does, and why it exists</b></summary>
 
 | | What it is | Why it exists |
 |---|---|---|
@@ -77,6 +80,8 @@ The details stay under wraps until it is ready. It is the thing I am most impati
 | **[contextdiet](https://github.com/hytztrk-ux/contextdiet)** | Finds the skills, plugins, MCP servers and memory files Claude Code loads on every turn, and switches off what a project does not need, with a backup and an undo | A PHP skill pack should not cost tokens on every message of a Rust project |
 | **[Rust Cop](https://github.com/hytztrk-ux/rust-cop)** | An on-rails light-gun shooter built with Bevy at BlackFlagBytes, now in open beta for Windows | To find out, in public, whether a real arcade game can be made in Rust |
 
+</details>
+
 The tools are written in Rust, documented in English and Turkish (most also in Chinese), and ship prebuilt
 binaries for Linux, macOS and Windows. AI Pulse (Tauri) and Rust Cop (Bevy) are Windows apps for now. All of it is MIT licensed.
 
@@ -85,9 +90,9 @@ for running image, chat and speech models locally.
 
 ### Day to day
 
-- **Enterprise systems.** An ERP platform we are building in-house, backend services, and the REST and SOAP integrations that connect them to everything else. Before that I spent years working with Canias ERP and TROIA.
+- **Enterprise systems.** ORENA, the backend services behind it, and the REST and SOAP integrations that connect them to everything else. Before that I spent years working with Canias ERP and TROIA.
 - **Cross-platform products.** Desktop and server software from a single codebase, mostly with Go, Rust, Tauri 2 and PostgreSQL.
-- **Games.** Design and tooling at BlackFlagBytes.
+- **Games.** Design and tooling at BlackFlagBytes, in Rust with Bevy.
 - **Local AI.** Models and tooling that run on your own hardware.
 
 Off the keyboard: collecting and playing electric guitars.
@@ -96,8 +101,9 @@ Off the keyboard: collecting and playing electric guitars.
 
 <table>
   <tr><td><b>Languages</b></td><td>Rust · Go · JavaScript</td></tr>
-  <tr><td><b>Desktop &amp; runtime</b></td><td>Tauri 2 · Node.js</td></tr>
+  <tr><td><b>Desktop &amp; runtime</b></td><td>Tauri 2 · Vue · Node.js</td></tr>
+  <tr><td><b>Games</b></td><td>Bevy</td></tr>
   <tr><td><b>Data &amp; integration</b></td><td>PostgreSQL · SQLite · REST / JSON · SOAP / XML</td></tr>
 </table>
 
-<p align="center"><sub>Ankara</sub></p>
+<p align="center"><sub>Ankara · work enquiries: <a href="mailto:hayati.ozturk@nexnexus.com">hayati.ozturk@nexnexus.com</a></sub></p>
