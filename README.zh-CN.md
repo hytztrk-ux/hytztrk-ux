@@ -13,6 +13,11 @@
 </p>
 
 <p align="center">
+  <b>十二个在你自己机器上运行的开源工具：不需要服务器，不需要账号，不上传任何东西。</b><br>
+  如果某个工具帮你省下了一个下午，点个 ⭐ 能让更多人找到它。
+</p>
+
+<p align="center">
   <a href="https://github.com/hytztrk-ux/leafcut/blob/main/README.zh-CN.md"><img src="assets/card-leafcut.svg" alt="leafcut：离线 PDF 工具箱。" width="32%"></a>
   <a href="https://github.com/hytztrk-ux/watchpost/blob/main/README.zh-CN.md"><img src="assets/card-watchpost.svg" alt="watchpost：单文件可用性监控。" width="32%"></a>
   <a href="https://github.com/hytztrk-ux/neatly/blob/main/README.zh-CN.md"><img src="assets/card-neatly.svg" alt="neatly：基于规则的文件整理工具。" width="32%"></a>
@@ -28,6 +33,11 @@
   <a href="https://github.com/hytztrk-ux/promptcheck/blob/main/README.zh-CN.md"><img src="assets/card-promptcheck.svg" alt="promptcheck：提示词测试工具。" width="32%"></a>
   <a href="https://github.com/hytztrk-ux/askdir/blob/main/README.zh-CN.md"><img src="assets/card-askdir.svg" alt="askdir：在本地向一个文件夹里的文档提问。" width="32%"></a>
   <a href="https://github.com/hytztrk-ux/moot/blob/main/README.zh-CN.md"><img src="assets/card-moot.svg" alt="moot：多个 AI 模型分组辩论一个问题，由主持模型撰写报告。" width="32%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hytztrk-ux/contextdiet"><img src="assets/card-contextdiet.svg" alt="contextdiet：精简 Claude Code 每一轮都要加载的内容，可撤销。" width="48%"></a>
+  <a href="https://github.com/hytztrk-ux/rust-cop/blob/main/README.zh-CN.md"><img src="assets/card-rust-cop.svg" alt="Rust Cop：用 Rust 和 Bevy 编写的轨道光枪射击游戏，公开测试版。" width="48%"></a>
 </p>
 
 <p align="center">
@@ -60,8 +70,10 @@
 | **[askdir](https://github.com/hytztrk-ux/askdir/blob/main/README.zh-CN.md)** | 把一个文件夹索引到单个 SQLite 文件里，用本地模型回答相关问题并给出出处 | 向自己的文档提问，不应该意味着要把它们上传 |
 | **[moot](https://github.com/hytztrk-ux/moot/blob/main/README.zh-CN.md)** | 多个 AI 模型分组、分轮次辩论一个问题，由主持模型撰写报告 | 在难题上，一个模型的第一反应，不如几个模型互相检验之后得出的结论 |
 | **[AI Pulse](https://github.com/hytztrk-ux/ai-pulse/blob/main/README.zh-CN.md)** | 在一个 Windows 桌面小组件中显示 ChatGPT、Claude、Gemini 等的订阅额度、滚动配额和 API 余额 | 查看还剩多少额度，不应该需要打开十个浏览器标签页 |
+| **[contextdiet](https://github.com/hytztrk-ux/contextdiet)** | 找出 Claude Code 每一轮都会加载的技能、插件、MCP 服务器和记忆文件，为当前项目关闭用不到的部分，带备份和撤销 | 一个 PHP 技能包，不应该在 Rust 项目的每条消息里消耗 token |
+| **[Rust Cop](https://github.com/hytztrk-ux/rust-cop/blob/main/README.zh-CN.md)** | BlackFlagBytes 用 Bevy 制作的轨道光枪射击游戏，Windows 公开测试版 | 公开验证：用 Rust 能不能做出一款真正的街机游戏 |
 
-除 AI Pulse 外，所有项目都用 Rust 编写，提供英文、土耳其文和中文文档，并为 Linux、macOS 和 Windows 提供预编译二进制文件。AI Pulse 是一个用 Tauri 构建的 Windows 应用。全部采用 MIT 许可证。
+这些工具用 Rust 编写，提供英文和土耳其文文档（大多数也有中文），并为 Linux、macOS 和 Windows 提供预编译二进制文件。AI Pulse（Tauri）和 Rust Cop（Bevy）目前是 Windows 应用。全部采用 MIT 许可证。
 
 另外还有：**[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**，一个便携式工作室，用于在本地运行图像、对话和语音模型。
 

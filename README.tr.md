@@ -13,6 +13,11 @@
 </p>
 
 <p align="center">
+  <b>Kendi makinende çalışan on iki açık kaynak araç: sunucu yok, hesap yok, yükleme yok.</b><br>
+  Birini işine yarar bulursan bir ⭐ başkalarının da bulmasına yardım eder.
+</p>
+
+<p align="center">
   <a href="https://github.com/hytztrk-ux/leafcut/blob/main/README.tr.md"><img src="assets/card-leafcut.svg" alt="leafcut: çevrimdışı PDF aracı." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/watchpost/blob/main/README.tr.md"><img src="assets/card-watchpost.svg" alt="watchpost: tek dosyalık erişilebilirlik izleyici." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/neatly/blob/main/README.tr.md"><img src="assets/card-neatly.svg" alt="neatly: kural tabanlı dosya düzenleyici." width="32%"></a>
@@ -28,6 +33,11 @@
   <a href="https://github.com/hytztrk-ux/promptcheck/blob/main/README.tr.md"><img src="assets/card-promptcheck.svg" alt="promptcheck: prompt'lar için test aracı." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/askdir/blob/main/README.tr.md"><img src="assets/card-askdir.svg" alt="askdir: bir klasördeki belgelere yerelde soru sorun." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/moot/blob/main/README.tr.md"><img src="assets/card-moot.svg" alt="moot: yapay zekâ modelleri bir soruyu takımlar hâlinde tartışır, raporu başkan yazar." width="32%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hytztrk-ux/contextdiet/blob/main/README.tr.md"><img src="assets/card-contextdiet.svg" alt="contextdiet: Claude Code'un her turda yüklediklerini azaltır, geri alınabilir." width="48%"></a>
+  <a href="https://github.com/hytztrk-ux/rust-cop/blob/main/README.tr.md"><img src="assets/card-rust-cop.svg" alt="Rust Cop: Rust ve Bevy ile yazılmış raylı ışın tabancası oyunu. Açık beta." width="48%"></a>
 </p>
 
 <p align="center">
@@ -64,9 +74,11 @@ Ayrıntılar hazır olana kadar bizde kalıyor. Göstermek için en çok sabırs
 | **[askdir](https://github.com/hytztrk-ux/askdir/blob/main/README.tr.md)** | Bir klasörü tek bir SQLite dosyasına indeksler, yerel modelle kaynak göstererek soruları cevaplar | Kendi belgelerinize soru sormak için onları bir yere yüklemeniz gerekmemeli |
 | **[moot](https://github.com/hytztrk-ux/moot/blob/main/README.tr.md)** | Birden çok yapay zekâ modelini takımlar hâlinde, turlarla tartıştırır; sonuç raporunu başkan model yazar | Zor bir soruda tek bir modelin ilk cevabı yerine, birbirini sınayan birkaç görüşün vardığı sonucu görmek için |
 | **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)** | ChatGPT, Claude, Gemini ve diğerlerindeki abonelik limitlerini, kotaları ve API bakiyelerini tek bir Windows masaüstü aracında gösterir | Limitin dolmasına ne kadar kaldığını görmek için on ayrı sekme açmak gerekmemeli |
+| **[contextdiet](https://github.com/hytztrk-ux/contextdiet/blob/main/README.tr.md)** | Claude Code'un her turda yüklediği skill, eklenti, MCP sunucusu ve hafıza dosyalarını bulur; projenin ihtiyaç duymadıklarını yedek alıp geri alınabilir şekilde kapatır | Bir PHP skill paketi, Rust projesindeki her mesajda token yememeli |
+| **[Rust Cop](https://github.com/hytztrk-ux/rust-cop/blob/main/README.tr.md)** | BlackFlagBytes'ta Bevy ile yazılan raylı ışın tabancası oyunu; Windows için açık betada | Gerçek bir salon oyununun Rust ile yapılıp yapılamayacağını herkesin önünde görmek için |
 
-AI Pulse dışındakilerin hepsi Rust ile yazıldı, İngilizce, Türkçe ve Çince belgeli; Linux, macOS ve Windows için
-hazır derlenmiş sürümleri var. AI Pulse, Tauri ile yazılmış bir Windows uygulaması. Hepsi MIT lisanslı.
+Araçlar Rust ile yazıldı, İngilizce ve Türkçe belgeli (çoğu Çince de); Linux, macOS ve Windows için hazır
+derlenmiş sürümleri var. AI Pulse (Tauri) ve Rust Cop (Bevy) şimdilik Windows uygulaması. Hepsi MIT lisanslı.
 
 Ayrıca: **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, görsel, sohbet ve ses
 modellerini yerelde çalıştıran taşınabilir bir stüdyo.

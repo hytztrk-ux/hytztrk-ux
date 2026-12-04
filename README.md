@@ -13,6 +13,11 @@
 </p>
 
 <p align="center">
+  <b>Twelve open-source tools that run on your own machine: no server, no account, no upload.</b><br>
+  If one saves you an afternoon, a ⭐ helps other people find it.
+</p>
+
+<p align="center">
   <a href="https://github.com/hytztrk-ux/leafcut"><img src="assets/card-leafcut.svg" alt="leafcut: offline PDF toolkit. Merge, split, rotate, compress." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/watchpost"><img src="assets/card-watchpost.svg" alt="watchpost: uptime monitor in one binary, with alerts and a built-in status page." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/neatly"><img src="assets/card-neatly.svg" alt="neatly: rule-based file organizer. Preview first, undo anything." width="32%"></a>
@@ -28,6 +33,11 @@
   <a href="https://github.com/hytztrk-ux/promptcheck"><img src="assets/card-promptcheck.svg" alt="promptcheck: a test runner for prompts." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/askdir"><img src="assets/card-askdir.svg" alt="askdir: ask questions about a folder of documents, locally." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/moot"><img src="assets/card-moot.svg" alt="moot: AI models argue a question in teams; a chair model writes the report." width="32%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hytztrk-ux/contextdiet"><img src="assets/card-contextdiet.svg" alt="contextdiet: trims what Claude Code loads on every turn, with an undo." width="48%"></a>
+  <a href="https://github.com/hytztrk-ux/rust-cop"><img src="assets/card-rust-cop.svg" alt="Rust Cop: an on-rails light-gun shooter in Rust and Bevy. Open beta." width="48%"></a>
 </p>
 
 <p align="center">
@@ -64,9 +74,11 @@ The details stay under wraps until it is ready. It is the thing I am most impati
 | **[askdir](https://github.com/hytztrk-ux/askdir)** | Indexes a folder into one SQLite file and answers questions about it with a local model, with citations | Asking your own documents a question should not mean uploading them |
 | **[moot](https://github.com/hytztrk-ux/moot)** | Several AI models argue a question in teams and rounds, and a chair model writes the report | On a hard question, one model's first answer is worth less than what several come to after testing each other |
 | **[AI Pulse](https://github.com/hytztrk-ux/AI-PULSE)** | Shows subscription limits, rolling quotas and API balances for ChatGPT, Claude, Gemini and others in one Windows desktop widget | Seeing how much of a limit is left should not take ten browser tabs |
+| **[contextdiet](https://github.com/hytztrk-ux/contextdiet)** | Finds the skills, plugins, MCP servers and memory files Claude Code loads on every turn, and switches off what a project does not need, with a backup and an undo | A PHP skill pack should not cost tokens on every message of a Rust project |
+| **[Rust Cop](https://github.com/hytztrk-ux/rust-cop)** | An on-rails light-gun shooter built with Bevy at BlackFlagBytes, now in open beta for Windows | To find out, in public, whether a real arcade game can be made in Rust |
 
-Everything except AI Pulse is written in Rust, documented in English, Turkish and Chinese, and ships prebuilt
-binaries for Linux, macOS and Windows. AI Pulse is a Windows app built with Tauri. All of it is MIT licensed.
+The tools are written in Rust, documented in English and Turkish (most also in Chinese), and ship prebuilt
+binaries for Linux, macOS and Windows. AI Pulse (Tauri) and Rust Cop (Bevy) are Windows apps for now. All of it is MIT licensed.
 
 Also here: **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, a portable studio
 for running image, chat and speech models locally.
