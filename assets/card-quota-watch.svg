@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210" role="img" aria-label="claude-quota-watch: every AI quota you pay for, one glance above the Claude Code prompt.">
+  <rect x="1" y="1" width="398" height="208" rx="16" fill="#11161d" stroke="#2f3a47" stroke-width="2"/>
+  <g transform="translate(28 26)"><circle cx="28" cy="28" r="28" fill="#2a2f39"/><g stroke-linecap="round" stroke-width="5"><line x1="13" y1="17" x2="26" y2="17" stroke="#4285F4"/><line x1="13" y1="25" x2="41" y2="25" stroke="#D97757"/><line x1="13" y1="33" x2="21" y2="33" stroke="#10A37F"/><line x1="13" y1="41" x2="31" y2="41" stroke="#f1f4f8"/></g></g>
+  <text x="28" y="118" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#f1f4f8" letter-spacing="-0.6">claude-quota-watch</text>
+  <text x="28" y="146" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#a3adba">Every AI quota you pay for,</text>
+  <text x="28" y="167" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#a3adba">one glance above the prompt.</text>
+  <text x="28" y="192" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#a3adba" opacity="0.75" letter-spacing="1.4">TYPESCRIPT · CLAUDE CODE PLUGIN · MIT</text>
+</svg>

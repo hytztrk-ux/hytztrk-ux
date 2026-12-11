@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <b>十一个开源工具和一款游戏，都为在你自己的机器上运行而写。</b><br>
+  <b>十二个开源工具和一款游戏，都为在你自己的机器上运行而写。</b><br>
   如果其中某个帮你省下了一个下午，点个 ⭐ 能让更多人找到它。
 </p>
 
@@ -41,6 +41,10 @@
   <a href="https://github.com/hytztrk-ux/rust-cop/blob/main/README.zh-CN.md"><img src="assets/card-rust-cop.svg" alt="Rust Cop：用 Rust 和 Bevy 编写的轨道光枪射击游戏，公开测试版。" width="32%"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/hytztrk-ux/claude-quota-watch"><img src="assets/card-quota-watch.svg" alt="claude-quota-watch：在 Claude Code 输入框上方显示 Antigravity、Claude、ChatGPT 和 GLM 的配额以及 DeepSeek 余额。" width="32%"></a>
+</p>
+
 我在 **[NEXNEXUS](https://nexnexus.com)** 负责技术，我们在那里开发企业软件以及围绕它的各种集成。在 **[BlackFlagBytes](https://www.blackflagbytes.com)** 我做游戏设计，第一款可以玩的是 **[Rust Cop](https://github.com/hytztrk-ux/rust-cop/blob/main/README.zh-CN.md)**。其余时间，我写一些自己一直想要的小工具，并发布在这里。
 
 这些工具有一个共同点：轻量，一套代码跑在多个平台上，不需要专门的服务器就能用。
@@ -66,6 +70,7 @@
 | **[fitcheck](https://github.com/hytztrk-ux/fitcheck/blob/main/README.zh-CN.md)** | 读取你的内存、CPU 和 GPU，告诉你哪些本地模型能运行，并实测速度 | “这个模型在我的机器上能跑吗？”应该在下载 20 GB 之前就有答案 |
 | **[promptcheck](https://github.com/hytztrk-ux/promptcheck/blob/main/README.zh-CN.md)** | 提示词的测试工具：预期写在一个 TOML 文件里，在多个模型上运行 | 昨天还好用的提示词，在模型变化时应该在 CI 里明确地失败 |
 | **[contextdiet](https://github.com/hytztrk-ux/contextdiet)** | 找出 Claude Code 每一轮都会加载的技能、插件、MCP 服务器和记忆文件，为当前项目关闭用不到的部分，带备份和撤销 | 一个 PHP 技能包，不应该在 Rust 项目的每条消息里消耗 token |
+| **[claude-quota-watch](https://github.com/hytztrk-ux/claude-quota-watch)** | 一个 Claude Code 插件：输入框上方的一条细栏显示 Antigravity、Claude、ChatGPT 和 GLM 的配额以及 DeepSeek 余额；`/kota` 列出每个窗口及其重置时间 | 同时使用多个 AI 套餐时，快要用完的额度应该在打字时就能看到 |
 | **[leafcut](https://github.com/hytztrk-ux/leafcut/blob/main/README.zh-CN.md)** | 在桌面应用或终端中合并、拆分、旋转和压缩 PDF | 处理 PDF 不应该需要把合同上传到某个网站 |
 | **[spokenly](https://github.com/hytztrk-ux/spokenly/blob/main/README.zh-CN.md)** | 在你自己的机器上把音频和视频转写成文本和字幕（txt、srt、vtt、json） | 把会议录音转成文字，不应该需要上传到某个网站 |
 | **[neatly](https://github.com/hytztrk-ux/neatly/blob/main/README.zh-CN.md)** | 由几条 TOML 规则驱动的文件整理工具 | 只有能先预览、事后能撤销，整理下载文件夹才是安全的 |
@@ -75,7 +80,7 @@
 
 </details>
 
-这些工具用 Rust 编写，提供英文和土耳其文文档（大多数也有中文），并为 Linux、macOS 和 Windows 提供预编译二进制文件。AI Pulse（Tauri）和 Rust Cop（Bevy）目前是 Windows 应用。全部采用 MIT 许可证。
+这些工具用 Rust 编写，提供英文和土耳其文文档（大多数也有中文），并为 Linux、macOS 和 Windows 提供预编译二进制文件。AI Pulse（Tauri）和 Rust Cop（Bevy）目前是 Windows 应用；claude-quota-watch 是用 TypeScript 编写的 Claude Code 插件。全部采用 MIT 许可证。
 
 另外还有：**[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**，一个便携式工作室，用于在本地运行图像、对话和语音模型。
 

@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <b>Kendi makinende çalışmak için yazılmış on bir açık kaynak araç ve bir oyun.</b><br>
+  <b>Kendi makinende çalışmak için yazılmış on iki açık kaynak araç ve bir oyun.</b><br>
   Biri sana bir öğleden sonra kazandırırsa, bir ⭐ başkalarının da bulmasına yardım eder.
 </p>
 
@@ -39,6 +39,10 @@
   <a href="https://github.com/hytztrk-ux/watchpost/blob/main/README.tr.md"><img src="assets/card-watchpost.svg" alt="watchpost: tek dosyalık erişilebilirlik izleyici." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/ai-pulse/blob/main/README.tr.md"><img src="assets/card-aipulse.svg" alt="AI Pulse: yapay zekâ limitleriniz, kotalarınız ve bakiyeleriniz tek bir masaüstü aracında." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/rust-cop/blob/main/README.tr.md"><img src="assets/card-rust-cop.svg" alt="Rust Cop: Rust ve Bevy ile yazılmış raylı ışın tabancası oyunu. Açık beta." width="32%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hytztrk-ux/claude-quota-watch/blob/main/README.tr.md"><img src="assets/card-quota-watch.svg" alt="claude-quota-watch: Claude Code istem satırının üstünde Antigravity, Claude, ChatGPT ve GLM kotaları ile DeepSeek bakiyesi." width="32%"></a>
 </p>
 
 **[NEXNEXUS](https://nexnexus.com)**'ta mühendisliği yönetiyorum; kurumsal yazılım ve onu her şeye bağlayan
@@ -70,6 +74,7 @@ Ayrıntılar hazır olana kadar bizde kalıyor. Göstermek için en çok sabırs
 | **[fitcheck](https://github.com/hytztrk-ux/fitcheck/blob/main/README.tr.md)** | RAM, işlemci ve ekran kartınıza bakıp hangi yerel modellerin çalışacağını söyler, hızını ölçer | "Bu model bende çalışır mı?" sorusunun cevabı 20 GB indirmeden önce bilinmeli |
 | **[promptcheck](https://github.com/hytztrk-ux/promptcheck/blob/main/README.tr.md)** | Prompt'lar için test aracı: beklentiler tek bir TOML dosyasında, birden çok modele karşı çalışır | Dün çalışan bir prompt, model değişince CI'da açıkça kırılmalı |
 | **[contextdiet](https://github.com/hytztrk-ux/contextdiet/blob/main/README.tr.md)** | Claude Code'un her turda yüklediği skill, eklenti, MCP sunucusu ve hafıza dosyalarını bulur; projenin ihtiyaç duymadıklarını yedek alıp geri alınabilir şekilde kapatır | Bir PHP skill paketi, Rust projesindeki her mesajda token yememeli |
+| **[claude-quota-watch](https://github.com/hytztrk-ux/claude-quota-watch/blob/main/README.tr.md)** | Bir Claude Code eklentisi: istem satırının üstündeki ince bir bant Antigravity, Claude, ChatGPT ve GLM kotalarını ve DeepSeek bakiyesini gösterir; `/kota` her pencereyi sıfırlanma saatiyle yazar | Birkaç yapay zekâ planı yan yana kullanılırken dolmak üzere olan limit, yazarken görünür olmalı |
 | **[leafcut](https://github.com/hytztrk-ux/leafcut/blob/main/README.tr.md)** | PDF'leri masaüstü uygulamasından ya da terminalden birleştirir, böler, döndürür, sıkıştırır | Bir PDF'i düzenlemek için sözleşmenizi bir web sitesine yüklemek zorunda kalmamalısınız |
 | **[spokenly](https://github.com/hytztrk-ux/spokenly/blob/main/README.tr.md)** | Ses ve video dosyalarını bilgisayarınızda metne ve altyazıya döker (txt, srt, vtt, json) | Bir toplantı kaydını yazıya dökmek için onu bir web sitesine yüklemek zorunda kalmamalısınız |
 | **[neatly](https://github.com/hytztrk-ux/neatly/blob/main/README.tr.md)** | Birkaç TOML kuralıyla çalışan dosya düzenleyici | İndirilenler klasörünü toplamak, ancak önce önizleyip sonra geri alabiliyorsanız güvenlidir |
@@ -80,7 +85,7 @@ Ayrıntılar hazır olana kadar bizde kalıyor. Göstermek için en çok sabırs
 </details>
 
 Araçlar Rust ile yazıldı, İngilizce ve Türkçe belgeli (çoğu Çince de); Linux, macOS ve Windows için hazır
-derlenmiş sürümleri var. AI Pulse (Tauri) ve Rust Cop (Bevy) şimdilik Windows uygulaması. Hepsi MIT lisanslı.
+derlenmiş sürümleri var. AI Pulse (Tauri) ve Rust Cop (Bevy) şimdilik Windows uygulaması; claude-quota-watch ise TypeScript ile yazılmış bir Claude Code eklentisi. Hepsi MIT lisanslı.
 
 Ayrıca: **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, görsel, sohbet ve ses
 modellerini yerelde çalıştıran taşınabilir bir stüdyo.

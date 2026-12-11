@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <b>Eleven open-source tools and one game, built to run on your own machine.</b><br>
+  <b>Twelve open-source tools and one game, built to run on your own machine.</b><br>
   If one of them saves you an afternoon, a ⭐ helps other people find it.
 </p>
 
@@ -39,6 +39,10 @@
   <a href="https://github.com/hytztrk-ux/watchpost"><img src="assets/card-watchpost.svg" alt="watchpost: uptime monitor in one binary, with alerts and a built-in status page." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/AI-PULSE"><img src="assets/card-aipulse.svg" alt="AI Pulse: your AI limits, quotas and balances in one desktop widget." width="32%"></a>
   <a href="https://github.com/hytztrk-ux/rust-cop"><img src="assets/card-rust-cop.svg" alt="Rust Cop: an on-rails light-gun shooter in Rust and Bevy. Open beta." width="32%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hytztrk-ux/claude-quota-watch"><img src="assets/card-quota-watch.svg" alt="claude-quota-watch: Antigravity, Claude, ChatGPT and GLM quotas and the DeepSeek balance above the Claude Code prompt." width="32%"></a>
 </p>
 
 I run engineering at **[NEXNEXUS](https://nexnexus.com)**, where we build enterprise software and the integrations
@@ -70,6 +74,7 @@ The details stay under wraps until it is ready. It is the thing I am most impati
 | **[fitcheck](https://github.com/hytztrk-ux/fitcheck)** | Reads your RAM, CPU and GPU and says which local models will run, then measures the speed | "Will this model run on my machine?" deserves an answer before a 20 GB download |
 | **[promptcheck](https://github.com/hytztrk-ux/promptcheck)** | A test runner for prompts: expectations in one TOML file, run against several models | A prompt that worked yesterday should fail loudly in CI when the model changes |
 | **[contextdiet](https://github.com/hytztrk-ux/contextdiet)** | Finds the skills, plugins, MCP servers and memory files Claude Code loads on every turn, and switches off what a project does not need, with a backup and an undo | A PHP skill pack should not cost tokens on every message of a Rust project |
+| **[claude-quota-watch](https://github.com/hytztrk-ux/claude-quota-watch)** | A Claude Code plugin: a thin band above the prompt shows Antigravity, Claude, ChatGPT and GLM quotas and the DeepSeek balance; `/kota` prints every window with its reset time | When several AI plans run side by side, the limit you are about to hit should be visible while you type |
 | **[leafcut](https://github.com/hytztrk-ux/leafcut)** | Merge, split, rotate and compress PDFs from a desktop app or the terminal | PDF chores should not require uploading a contract to a website |
 | **[spokenly](https://github.com/hytztrk-ux/spokenly)** | Transcribes audio and video files to text and subtitles (txt, srt, vtt, json) on your own machine | Getting a meeting recording into text should not require uploading it to a website |
 | **[neatly](https://github.com/hytztrk-ux/neatly)** | A file organizer driven by a few TOML rules | Tidying Downloads is only safe if you can preview it first and undo it afterwards |
@@ -80,7 +85,7 @@ The details stay under wraps until it is ready. It is the thing I am most impati
 </details>
 
 The tools are written in Rust, documented in English and Turkish (most also in Chinese), and ship prebuilt
-binaries for Linux, macOS and Windows. AI Pulse (Tauri) and Rust Cop (Bevy) are Windows apps for now. All of it is MIT licensed.
+binaries for Linux, macOS and Windows. AI Pulse (Tauri) and Rust Cop (Bevy) are Windows apps for now; claude-quota-watch is a Claude Code plugin written in TypeScript. All of it is MIT licensed.
 
 Also here: **[DD:YZ](https://github.com/hytztrk-ux/SansursuzLokalAIStudyosu-DDYZ)**, a portable studio
 for running image, chat and speech models locally.
